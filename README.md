@@ -1,31 +1,36 @@
-<h2 align="left">Hi 👋! I'm Rubén</h2>
+# Proposed replacement — GitHub profile README
+
+<h1 align="left">Hi, I'm Rubén Carribero</h1>
 
 <p align="left">
-💻 Backend developer in training (DAM)<br>
-⚙️ Building APIs and service-oriented systems<br>
-🧠 Focused on understanding how systems work internally
+Junior professional focused on DevOps and Cloud Operations.<br>
+AWS Certified Cloud Practitioner (CLF-C02).<br>
+Based in Cádiz, Spain; open to relocation to Seville and remote roles from Spain.
 </p>
 
-### 🚀 Tech Stack
+## About
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain.svg" height="30" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" />
-</div>
+I hold vocational qualifications in Multiplatform Application Development (DAM) and Microcomputer Systems and Networks (SMR). I am building practical skills in Linux, Bash, Git, Terraform and AWS through personal projects and labs.
 
-### 📌 Focus
+My initial professional experience includes Java/Spring Boot REST APIs, PHP/JavaScript/MySQL web applications, and systems support involving Windows Server and LAN connectivity.
 
-- REST APIs & backend architecture  
-- Databases (PostgreSQL, Supabase)  
-- Docker & development environments  
-- Scalable and maintainable systems  
+I am looking for a junior opportunity in DevOps, Cloud Operations, Cloud Support or junior systems administration. Terraform and Bash projects are personal learning labs; they are not production deployments.
+
+## Current focus
+
+- Linux and Bash administration exercises.
+- AWS fundamentals and Terraform infrastructure labs.
+- Reproducible validation in GitHub Actions. The Bash repository currently checks syntax with `bash -n`; it does not yet provide behavioral or security validation.
+- Backend development with Java and Spring Boot as a complementary skill.
+
+## Learning repositories in progress
+
+- [Linux System Administration & Bash Automation](https://github.com/RCarribero/bash-linux-automation) — educational scripts; review the repository's limitations before running them.
+- [Terraform Infrastructure](https://github.com/RCarribero/terraform-infrastructure) — AWS infrastructure lab. The current code has not been verified or deployed in this review; it must not be treated as production-ready.
+
+## Technologies
+
+Linux · Bash · AWS fundamentals · Terraform (personal lab) · Git · GitHub Actions · Java · Spring Boot · SQL
+
+English: approximately B1, uncertified.
 
